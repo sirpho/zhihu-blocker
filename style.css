@@ -1,0 +1,18 @@
+/* ====================================== */
+/* 知乎页面屏蔽元素 CSS —— 可自由增删规则 */
+/* ====================================== */
+.Pc-Business-Card-PcTopFeedBanner {
+  display: none !important;
+}
+.WriteArea.Card {
+  display: none !important;
+}
+
+[data-za-detail-view-path-module="RightSideBar"] {
+  display: none !important;
+}
+
+.Topstory-container {
+  width: unset !important;
+  justify-content: center;
+}

@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "知乎元素屏蔽助手",
+  "version": "1.0",
+  "description": "屏蔽知乎页面指定广告、推荐、模块等元素",
+  "permissions": [],
+  "content_scripts": [
+    {
+      "matches": ["https://www.zhihu.com/*"],
+      "css": ["style.css"],
+      "run_at": "document_start"
+    }
+  ],
+  "icons": {
+    "48": "知乎.ico"
+  }
+}
