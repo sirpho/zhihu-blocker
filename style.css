@@ -4,6 +4,9 @@
 .Pc-Business-Card-PcTopFeedBanner {
   display: none !important;
 }
+.TopstoryItem--advertCard {
+  display: none !important;
+}
 .WriteArea.Card {
   display: none !important;
 }
